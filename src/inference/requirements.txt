@@ -1,0 +1,4 @@
+# Inference dependencies for SageMaker
+# Note: torch is provided by the SageMaker container (PyTorch 2.3.0)
+transformers>=4.30.0
+

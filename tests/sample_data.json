@@ -1,0 +1,43 @@
+[
+  {
+    "text": "Bro, this vibe is straight mid 😩",
+    "expected": "frustrated"
+  },
+  {
+    "text": "Yo, lowkey flexin' 💎🔥",
+    "expected": "sarcastic"
+  },
+  {
+    "text": "Fam, stop cappin', lowkey annoyed 😤",
+    "expected": "excited"
+  },
+  {
+    "text": "Homie, pull up or stay sus 🫡💀",
+    "expected": "annoyed"
+  },
+  {
+    "text": "Mate, IRL you fold faster than a Walmart chair 💀 😂",
+    "expected": "excited"
+  },
+  {
+    "text": "Bruh, you ghosted again 😭💀",
+    "expected": "lighthearted"
+  },
+  {
+    "text": "Sis, whole squad waitin' ⏰🔥",
+    "expected": "excited"
+  },
+  {
+    "text": "Dude, skibidi outta here, sigma style 🗿🔥",
+    "expected": "sarcastic"
+  },
+  {
+    "text": "Yo, you ghosted again 😭💀 😤🫠🔥",
+    "expected": "shocked"
+  },
+  {
+    "text": "Homie, this vibe is straight mid 😩 🫠🔥",
+    "expected": "sarcastic"
+  }
+]
+

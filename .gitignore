@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+sagemaker_test_env/
+test_env/
+
+# Model artifacts (too large for git)
+model_artifacts/
+model_artifacts_fixed/
+checkpoints/
+*.tar.gz
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+pytorch_model.bin
+
+# Training outputs
+training_output*.log
+*.log
+
+# AWS
+.aws/
+cdk.out/
+*.swp
+
+# IDE
+.vscode/
+.idea/
+*.iml
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# CDK
+cdk.context.json
